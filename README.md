@@ -19,6 +19,16 @@ npm run build
 npm run start
 ```
 
+The `robinsoft` CI runner uses Bun, matching the Pearson deployment convention:
+
+```sh
+bun install --frozen-lockfile
+bun --bun run build
+bun --bun run typecheck
+```
+
+Both lockfiles describe the same initial dependency set. Keep them synchronized when changing dependencies.
+
 ## Included
 
 - Homepage, collection, product details, favorites, about/store and 404 pages.
