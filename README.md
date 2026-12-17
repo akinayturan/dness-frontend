@@ -19,7 +19,7 @@ npm run build
 npm run start
 ```
 
-The `robinsoft` CI runner uses Bun, matching the Pearson deployment convention:
+GitHub Actions runs the same Bun-based checks on every push and pull request:
 
 ```sh
 bun install --frozen-lockfile
