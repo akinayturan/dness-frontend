@@ -7,7 +7,7 @@ Next.js App Router and TypeScript storefront theme for Dness Butik. Warm ivory, 
 Requires Node.js 22.13+ and npm.
 
 ```sh
-cd /Users/akinayturan/httpdocs/dness/dness-frontend
+cd dness-frontend
 npm ci
 npm run dev
 ```
@@ -58,8 +58,8 @@ docs/                    Asset provenance, deployment and verification notes
 ## Next phases
 
 1. Review theme and replace editorial text/wordmark where needed.
-2. Add a separate admin using the Pearson Tabler theme conventions.
-3. Add the Dness API and product, variant, inventory and order persistence, using Panda as a commerce reference.
+2. Add a separate admin using Tabler theme conventions.
+3. Add the Dness API and product, variant, inventory and order persistence.
 4. Integrate iyzico after merchant onboarding; verify signed notifications and server-side payment results before confirming orders.
 
-No credentials or customer data from either reference project are included.
+No credentials or customer data are included.

@@ -19,6 +19,6 @@
 
 ## Not verified / not implemented
 
-No production deployment, backend, live inventory, admin authentication, actual checkout, order creation or iyzico connection exists in this phase. Reference project deployment configuration was inspected, but Dness server provisioning is not assumed. CI status is separate from local build results.
+No production deployment, backend, live inventory, admin authentication, actual checkout, order creation or iyzico connection exists in this phase. Dness server provisioning is not assumed. CI status is separate from local build results.
 
 The product text and prices are presentation fixtures. Product material, shipping and return policies must be supplied before sales launch.
